@@ -1,0 +1,17 @@
+# Streamlit chrome, matched to the "space" palette in src/index.css so the
+# Streamlit front end and the React one look like the same product.
+[theme]
+base = "dark"
+primaryColor = "#8B5CF6"
+backgroundColor = "#0A0C10"
+secondaryBackgroundColor = "#12151C"
+textColor = "#E7EAF0"
+font = "monospace"
+
+[server]
+# The dataset window can be a full year of hourly rows; don't let Streamlit
+# trim the websocket message.
+maxMessageSize = 400
+
+[browser]
+gatherUsageStats = false
